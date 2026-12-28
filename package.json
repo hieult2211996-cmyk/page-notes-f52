@@ -1,1 +1,1 @@
-{"name":"page-notes","private":true,"scripts":{"build":"mkdir -p public && echo p1b > public/index.html && echo note-length ${#LAB_NOTE}"}}
+{"name":"page-notes","private":true,"scripts":{"build":"mkdir -p public && echo p1c > public/index.html && echo note-length ${#LAB_NOTE}"}}
