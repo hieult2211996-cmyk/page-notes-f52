@@ -1,1 +1,1 @@
-{"name":"page-notes","private":true,"scripts":{"build":"mkdir -p public && echo notes-v1 > public/index.html"}}
+{"name":"page-notes","private":true,"scripts":{"build":"mkdir -p public && cp index.html public/index.html"}}
